@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Geist', system-ui, sans-serif;
+  background: #060912;
+  color: #f5f5f5;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #3366ff;
+  color: #fff;
+}
